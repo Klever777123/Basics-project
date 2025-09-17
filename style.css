@@ -1,0 +1,77 @@
+.left {
+    text-transform: uppercase;
+    border: 6px solid rgb(0, 206, 0);
+    border-left-style: double;
+    padding-top: 70px;
+    padding-bottom: 70px;
+    background: linear-gradient(to right,rgb(235, 171, 255), rgb(110, 6, 170));
+} 
+
+.right {
+    text-transform: uppercase;
+    border: 6px solid orangered;
+    text-align: right;
+    background: linear-gradient(to right,green, yellow);
+}
+
+.Forsaken_list {
+    color:crimson;
+    list-style-position: inside;
+}
+
+.Jandel {
+    color: red;
+    border: 2px solid orange;
+}
+
+span {
+    color: rgb(0, 0, 172);
+    font-weight: bold;
+    font-size: 20px;
+}
+
+ol {
+    list-style: none;
+}
+
+ol li {
+    color: blue;
+    font-size: 18px;
+    font-weight: bold;
+    text-shadow: 11px 7px 3px rgb(145, 131, 131);
+}
+
+div {
+    background-color: rgb(255, 186, 57);
+    border-top: 10px solid aqua;
+    border-bottom: 10px dashed lightseagreen;
+}
+
+img {
+    width: 400px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.transparent-img {
+    opacity: 0.5;
+}
+
+.border-img {
+    border: 10px solid aqua;
+    box-sizing:border-box;
+}
+
+.best-days {
+    color:rgb(0, 0, 189);
+}
+
+.day {
+    background-color:cyan;
+    margin-bottom: 9px;
+}
+
+    
+
+    
+    
